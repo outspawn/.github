@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 96" role="img" aria-labelledby="outspawn-logo-title">
+  <title id="outspawn-logo-title">Outspawn</title>
+  <style>
+    :root { color: #191a19; }
+    @media (prefers-color-scheme: dark) { :root { color: #f6f6f2; } }
+  </style>
+  <g fill="currentColor">
+    <path transform="translate(4.8 4.8) scale(0.864)" fill-rule="evenodd" d="M47 3Q50 -2 53 3L60 23Q63 30 70 29L91 25Q97 25 94 30L80 46Q75 52 80 58L93 73Q96 79 90 78L68 74Q61 73 59 80L53 97Q50 102 47 97L40 77Q37 70 30 71L9 75Q3 75 6 70L20 54Q25 48 20 42L7 27Q4 21 10 22L32 26Q39 27 41 20Z M50 36L64 50 50 64 36 50Z"/>
+    <text x="101.76" y="70.5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="64" font-weight="700" letter-spacing="-3.52">Outspawn</text>
+  </g>
+</svg>
